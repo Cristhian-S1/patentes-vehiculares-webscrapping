@@ -1,0 +1,3 @@
+pip install cloudscraper beautifulsoup4 lxml playwright playwright-stealth
+
+playwright install chromium
